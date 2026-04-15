@@ -1,0 +1,5347 @@
+.tabligh--1{
+    width: 99%;
+    height: 250px;
+    display: flex;
+    flex-wrap: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    img{
+        width: 24.75%;
+        height: 90%;
+        border-radius: 8%;
+    }
+}
+.tabligh--2{
+    width: 99%;
+    height: 250px;
+    display: flex;
+    flex-wrap: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    img{
+        width: 24.75%;
+        height: 90%;
+        border-radius: 8%;
+    }
+}
+.dastebandi{
+    width: 1336px;
+    height: 498px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: flex-start;
+    .dastebandi--1{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 120px;
+        margin: 0 auto; 
+        h3{
+            font-family: yekan;
+            font-size: 20px;
+        }
+    }
+    .dastebandi--2{
+        width: 100%;
+        height: 378px;
+        .salamat{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--3{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--4{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            } 
+        }
+        .abzar{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--5{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--6{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .art{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--7{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--8{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .house{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--9{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--10{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .karthediye{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--11{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--12{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .behdashty{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--13{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--14{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .baby{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--15{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--16{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .tala{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--17{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--18{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+        .car{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: flex-start;
+            align-items: center;
+            .dastebandi--19{
+            width: 100%;
+            height: 43%;
+            display: block;        
+            img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+            }
+            h3{
+                font-size: 12px;
+                font-family: yekan;
+                color: #0C0C0C;
+                margin-top: 16px;
+                margin-left: 50px;
+            }
+            } 
+            .dastebandi--20{
+                width: 100%;
+                height: 43%;
+                display: flex;
+                display: block;           
+                img{
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                }
+                h3{
+                    font-size: 12px;
+                    font-family: yekan;
+                    color: #0C0C0C;
+                    margin-top: 16px;
+                    margin-left: 50px;
+                }
+            }
+        }
+    }       
+}
+.tabligh--3{
+    width: 1336px;
+    height: 284px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 15px;
+    img{
+        width: 49%;
+        height: 93%;
+        border-radius: 20px;
+    }
+}
+.berandha{
+    width: 1336px;
+    height: 240px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    .berandha--1{
+        width: 1300px;
+        height: 25%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        .berandha--1--1{
+            width: 44%;
+            height: 20%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+            align-items: center;
+            svg{
+                margin-top: 6px;
+            }
+        }
+        .berandha--1--2{
+            width: 54%;
+            height: 20%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: center;
+            h3{
+            text-align: center;
+            font-family: yekan;
+            font-size: 25px;
+            }
+        }
+    }
+    .berandha--2{
+        width: 100%;
+        height: 75%;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items: center;
+        .mySbrand{
+            width: 100%;
+            height: 80%;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0px;
+            img{
+                margin-right:40px;
+                width: 110px;
+                height: 110px;
+                object-fit: cover;
+            }
+            hr{
+                width: 1px;
+                height: 200px;
+                border: 0.5px solid #e7e7ec;
+            }
+        }  
+    }
+}
+.tabligh--4{
+    width: 1336px;
+    height: 304px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    
+    .tabligh--4--1{
+        width: 100%;
+        height: 90%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        img{
+        width: 49%;
+        height: 93%;
+        border-radius: 20px;
+    }
+    }
+}
+.tabligh--5{
+    width: 1336px;
+    height: 419px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    gap: 3px;
+    .jorabman{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .jorabman--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .jorabman--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .jorabman--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .jorabman--3--1{
+                width: 145px;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .jorabman--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .jorabman--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .jorabman--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .jorabman--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .jorabman--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    .elterabook{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .elterabook--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .elterabook--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .elterabook--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .elterabook--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .elterabook--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .elterabook--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .elterabook--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .elterabook--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .elterabook--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    hr{
+        width: 1px;
+        height: 100%;
+        border: 0.5px solid #e7e7ec;
+    }
+    .lawazemcar{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .lawazemcar--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .lawazemcar--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .lawazemcar--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .lawazemcar--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .lawazemcar--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .lawazemcar--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .lawazemcar--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .lawazemcar--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .lawazemcar--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    .waks{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .waks--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .waks--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .waks--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .waks--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .waks--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .waks--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .waks--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+            }
+            .waks--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .waks--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+}
+.porfrosh{
+    width: 1336px;
+    height: 404px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    margin-top: 20px;
+    .porfrosh--1{
+        width: 1300px;
+        height: 44px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .porfrosh--1--1{
+            width: 55%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 5px;
+            h2{
+                color: #0C0C0C;
+                font-size: 21px;
+                font-family: yekan;
+            }
+        }
+        .porfrosh--1--2{
+            width: 45%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+            align-items: center;
+            h4{
+                color: #19BFD3;
+                font-size: 14px;
+                font-family: yekan;
+            }
+        }
+    }
+    .porfrosh--2{
+        width: 100%;
+        height: 320px;
+        .bakhsh--1{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--1{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--1{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--2{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--3{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--2{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--4{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--5{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--6{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--3{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--7{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--8{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--9{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .bakhsh--2{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--4{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--10{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--11{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--12{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--5{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--13{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--14{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--15{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--6{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--16{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--17{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--18{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .bakhsh--3{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--7{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--19{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--20{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--21{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--8{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--22{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--23{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--24{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--9{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--25{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--26{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--27{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .bakhsh--4{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--10{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--28{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--29{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--30{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--11{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--31{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--32{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--33{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--12{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--34{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--35{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--36{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .bakhsh--5{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--13{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--37{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--38{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--39{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--14{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--40{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--41{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--42{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--15{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--43{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--44{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--45{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .bakhsh--6{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .ghesmat--16{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--46{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--47{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--48{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--17{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--49{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--50{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--51{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .ghesmat--18{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .wahed--52{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .wahed--53{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .wahed--54{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+    }
+}
+.tabligh--6{
+    width: 1336px;
+    height: 419px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    gap: 3px;
+    margin-top: 20px;
+    .tishertman{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .tishertman--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .tishertman--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .tishertman--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .tishertman--3--1{
+                width: 145px;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .tishertman--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .tishertman--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .tishertman--4--1{
+                width: 145px;
+                height: 100%;
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: center;
+                align-items: center;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .tishertman--4--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: center;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .tishertman--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    .jorabwoman{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .jorabwoman--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .jorabwoman--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .jorabwoman--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .jorabwoman--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .jorabwoman--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .jorabwoman--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .jorabwoman--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+               width: 1px;
+               height: 100%;
+               border: 0.5px solid #e7e7ec;
+            }
+            .jorabwoman--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .jorabwoman--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    hr{
+        width: 1px;
+        height: 100%;
+        border: 0.5px solid #e7e7ec;
+    }
+    .payephone{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .payephone--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .payephone--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .payephone--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .payephone--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .payephone--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .payephone--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .payephone--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .payephone--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .payephone--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+    .educationplay{
+        width: 330px;
+        height: 400px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .educationplay--1{
+            width: 292px;
+            height: 33px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h2{
+                color: #23254E;
+                font-family: yekan;
+                font-size: 20px;
+            }
+        }
+        .educationplay--2{
+            width: 292px;
+            height: 23px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            h4{
+                color: #81858B;
+                font-family: yekan;
+                font-size: 11px;
+            }
+        }
+        .educationplay--3{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .educationplay--3--1{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+                border: 0.5px solid #e7e7ec;
+            }
+            .educationplay--3--2{
+                display: flex;
+                flex-flow: column wrap;
+                justify-content: flex-end;
+                align-items: center;
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+        }
+        hr{
+            width: 90%;
+            height: 1px;
+            border: 0.5px solid #e7e7ec;
+        }
+        .educationplay--4{
+            width: 297px;
+            height: 145px;
+            display: flex;
+            flex-flow: column wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            .educationplay--4--1{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            hr{
+                width: 1px;
+                height: 100%;
+            }
+            .educationplay--4--2{
+                width: 145px;
+                height: 100%;
+                img{
+                width: 129.785px;
+                height: 129.785px;
+                }
+            }
+            
+        }
+        .educationplay--5{
+            width: 292.75px;
+            height: 26px;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: center;
+            h3{
+                color: #19BFD3;
+                font-family: yekan;
+                font-size: 12px;
+            }
+        }
+    }
+}
+.montakhab{
+    width: 1336px;
+    height: 860px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items:center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    margin-top: 20px;
+    .montakhab--1{
+        width: 1310px;
+        height: 73px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items:center;
+        gap: 5px;
+        h3{
+            font-size: 21px;
+            font-family: yekan;
+            color: #000000;
+        }
+    }
+    .montakhab--2{
+        width: 1336px;
+        height: 760px;
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        align-items:center;
+        hr{
+            width: 1px;
+            height: 100%;
+            border: 0.5px solid #e7e7ec;
+        }
+        .haraj--1{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--1--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--1--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--1--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--1--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-size: 14px;
+                            font-family: yekan;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--1--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-size: 20px;
+                            font-family: yekan;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--1--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--1--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--1--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--1--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--1--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--1--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--1--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--1--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--1--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--1--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--1--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--1--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--1--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--1--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--1--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--1--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+        .haraj--2{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--2--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--2--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--2--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--2--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--2--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--2--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--2--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--2--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--2--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--2--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--2--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--2--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--2--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--2--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--2--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--2--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--2--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--2--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--2--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--2--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--2--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+        .haraj--3{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--3--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--3--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--3--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--3--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--3--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--3--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--3--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--3--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--3--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--3--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--3--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--3--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--3--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--3--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--3--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--3--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--3--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--3--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--3--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--3--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--3--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+        .haraj--4{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--4--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--4--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--4--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--4--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--4--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--4--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--4--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--4--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--4--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--4--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--4--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--4--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--4--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--4--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--4--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--4--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--4--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--4--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--4--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--4--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--4--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+        .haraj--5{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--5--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--5--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--5--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--5--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--5--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--5--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--5--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--5--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--5--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--5--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--5--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--5--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--5--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--5--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--5--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--5--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--5--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--5--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--5--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--5--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--5--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+        .haraj--6{
+            width: 218px;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items:center;
+            hr{
+                width: 100%;
+                height: 1px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .haraj--6--1{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--6--1{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--6--1{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--6--1{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--6--1{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--6--1{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--6--1{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--6--2{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--6--2{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--6--2{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--6--2{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--6--2{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--6--2{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--6--2{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+            .haraj--6--3{
+                width: 100%;
+                height: 241.6;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items:center;
+                .aks--6--3{
+                    width: 201px;
+                    height: 154px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    img{
+                        width: 150px;
+                        height: 150px;
+                        object-fit: cover;
+                    }
+                }
+                .ghaymat--6--3{
+                    width: 201px;
+                    height: 63px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items:center;
+                    gap: 4px;
+                    .darsad--6--3{
+                        width: 34px;
+                        height: 20px;
+                        background-color: #e43333;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items:center;
+                        border-radius: 25px;
+                        h3{
+                            font-family: yekan;
+                            font-size: 14px;
+                            color: #FFFFFF;
+                        }
+                    }
+                    .hazine--6--3{
+                        width: 69%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: flex-end;
+                        align-items:center;
+                        h1{
+                            font-family: yekan;
+                            font-size: 20px;
+                            color:#3F4064;
+                        }
+                    }
+                    .toman--6--3{
+                        width: 10%;
+                        height: 100%;
+                        display: flex;
+                        flex-flow: row wrap;
+                        justify-content: center;
+                        align-items: center;
+                        margin-top: 7px;
+                    }
+
+                }
+                .takhfif--6--3{
+                    width: 201px;
+                    height: 26px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    h6{
+                        font-size:12px;
+                        font-family: yekan;
+                        color: #C0C2C5;
+                        margin-right: 120px;
+                    }
+                }
+            }
+        }
+
+    }
+}
+.daghtarin{
+    width: 1336px;
+    height: 404px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d0d0d6;
+    border-radius: 20px;
+    margin-top: 20px;
+    .daghtarin--1{
+        width: 1300px;
+        height: 44px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        .daghtarin--1--1{
+            width: 60%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 5px;
+            h2{
+                color: #0C0C0C;
+                font-size: 21px;
+                font-family: yekan;
+            }
+        }
+        .daghtarin--1--2{
+            width: 40%;
+            height: 100%;
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: flex-end;
+            align-items: center;
+            h4{
+                color: #19BFD3;
+                font-size: 14px;
+                font-family: yekan;
+            }
+        }
+    }
+    .daghtarin--2{
+        width: 100%;
+        height: 320px;
+        .section--1{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--1{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--1{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--2{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--3{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--2{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--4{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--5{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--6{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--3{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--7{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--8{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--9{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .section--2{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--4{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--10{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--11{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--12{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--5{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--13{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--14{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--15{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--6{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--16{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--17{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--18{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .section--3{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--7{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--19{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--20{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--21{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--8{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--22{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--23{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--24{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--9{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--25{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--26{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--27{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .section--4{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--10{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--28{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--29{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--30{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--11{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--31{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--32{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--33{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--12{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--34{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--35{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--36{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .section--5{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--13{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--37{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--38{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--39{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--14{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--40{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--41{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--42{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--15{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--43{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--44{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--45{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+        .section--6{
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            align-items: flex-start;
+            width: 314.5px;
+            height:298px ;
+            hr{
+                width: 60%;
+                height: 1px;
+                margin-right: 100px;
+                border: 0.5px solid #e7e7ec;
+            }
+            .part--16{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--46{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--47{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--48{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--17{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--49{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--50{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--51{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+            .part--18{
+                width: 314.5;
+                height: 86px;
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 5px;
+                .unit--52{
+                    width: 86px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 0;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                .unit--53{
+                    width: 18px;
+                    height: 86px;
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    margin-right: 10px;
+                    h1{
+                        font-size:26px ;
+                        font-family: yekan;
+                        color: #19BFD3;
+                    }
+                }
+                .unit--54{
+                    display: flex;
+                    flex-flow: row wrap;
+                    justify-content: center;
+                    align-items: center;
+                    width: 186px;
+                    height: 52px;
+                    h3{
+                        font-size:12px ;
+                        font-family: yekan;
+                        color: #3F4064;
+                    }
+                }
+            }
+        }
+    }
+}
+.reads{
+    width: 1336px;
+    height: 62.59px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    .reads--1{
+        width: 50%;
+        height: 33.59px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: center;
+        margin-top: 25px;
+        h3{
+            font-size: 20px;
+            font-family: yekan;
+            color: #0C0C0C;
+            margin-right: 30px;
+        }
+    }
+    .reads--2{
+        width: 50%;
+        height: 26px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-end;
+        align-items: center;
+        h5{
+            font-size: 12px;
+            font-family: yekan;
+            color: #19BFD3;
+            margin-left: 30px;
+        }
+    }
+}
+.photoend{
+    width: 1336px;
+    height: 200px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    margin-top: 30px;
+    .photoend--1{
+        width: 320px;
+        height: 200px;
+        position: relative;
+        &:hover img{
+            transform: rotateY(180deg);
+        }
+        img{
+            width: 320px;
+            height: 200px;
+            position: absolute;
+            border-radius: 20px;
+            object-fit: cover;
+            transition: 300ms;
+            z-index: 10;
+            transform: rotateY(0);
+            backface-visibility: hidden;
+        }
+        .photoend--1--1{
+            width: 300px;
+            height: 200px;
+            position: absolute;
+            border-radius: 20px;
+            h3{
+                margin-top: 100px;
+                text-align: center;
+                color: #0C0C0C;
+                font-family: yekan;
+                font-size: 15px;
+                opacity: 0.7;
+            }
+        }
+    }
+    .photoend--2{
+        width: 320px;
+        height: 200px;
+        position: relative;
+        &:hover img{
+            transform: rotateY(180deg);
+        }
+        img{
+            width: 320px;
+            height: 200px;
+            position: absolute;
+            border-radius: 20px;
+            object-fit: cover;
+            transition: 300ms;
+            z-index: 10;
+            transform: rotateY(0);
+            backface-visibility: hidden;
+        }
+        h3{
+                margin-top: 100px;
+                text-align: center;
+                color: #0C0C0C;
+                font-family: yekan;
+                font-size: 15px;
+                opacity: 0.7;
+            }
+    }
+    .photoend--3{
+        width: 320px;
+        height: 200px;
+        position: relative;
+        &:hover img{
+            transform: rotateY(180deg);
+        }
+        img{
+            width: 320px;
+            height: 200px;
+            position: absolute;
+            border-radius: 20px;
+            object-fit: cover;
+            transition: 300ms;
+            z-index: 10;
+            transform: rotateY(0);
+            backface-visibility: hidden;
+        }
+        h3{
+            margin-top: 100px;
+            text-align: center;
+            color: #0C0C0C;
+            font-family: yekan;
+            font-size: 15px;
+            opacity: 0.7;
+        }
+    }
+    .photoend--4{
+        width: 320px;
+        height: 200px;
+        position: relative;
+        &:hover img{
+            transform: rotateY(180deg);
+        }
+        img{
+            width: 320px;
+            height: 200px;
+            position: absolute;
+            border-radius: 20px;
+            object-fit: cover;
+            transition: 300ms;
+            z-index: 10;
+            transform: rotateY(0);
+            backface-visibility: hidden;
+        }
+        h3{
+            margin-top: 100px;
+            text-align: center;
+            color: #0C0C0C;
+            font-family: yekan;
+            font-size: 15px;
+            opacity: 0.7;
+        }
+    }
+    
+}
+.khat{
+    width: 100%;
+    height: 1px;
+    border: 1px solid #d0d0d6;
+    margin-top: 40px;
+}

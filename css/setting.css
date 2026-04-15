@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    direction: rtl;
+}
+
+@font-face {
+    font-family: yekan;
+    src: url(../font/IRANYekanWeb.eot);
+    src: url(../font/IRANYekanWeb.ttf);
+    src: url(../font/IRANYekanWeb.woff);
+    src: url(../font/IRANYekanWeb.woff2);
+}
+.wrapper{
+    width: 100%;
+}
+.swiper {
+      width: 100%;
+      height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
